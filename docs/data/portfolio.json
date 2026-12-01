@@ -1,7 +1,7 @@
 {
  "capitalInicial": 10000,
  "inicio": "2026-05-28",
- "efectivo": 5368.014845418282,
+ "efectivo": 3769.637901655893,
  "posiciones": {
   "TSLA": {
    "acciones": 2.4180032419378015,
@@ -14,6 +14,10 @@
   "AAPL": {
    "acciones": 4.966100348052959,
    "costoPromedio": 349.25453999999996
+  },
+  "XOM": {
+   "acciones": 9.882242554257177,
+   "costoPromedio": 161.58075
   }
  },
  "operaciones": [
@@ -2225,6 +2229,15 @@
    "monto": 1510.56,
    "ganancia": -49.14,
    "motivo": "Salida por señal/riesgo"
+  },
+  {
+   "fecha": "2026-11-30",
+   "ticker": "XOM",
+   "lado": "COMPRA",
+   "acciones": 9.8822,
+   "precio": 161.58,
+   "monto": 1598.38,
+   "motivo": "Entrada/aumento por señal"
   }
  ],
  "historial": [
@@ -2867,6 +2880,11 @@
    "fecha": "2026-11-27",
    "valor": 9775.8,
    "benchmark": 9700.63
+  },
+  {
+   "fecha": "2026-11-30",
+   "valor": 9745.4,
+   "benchmark": 9761.9
   }
  ],
  "benchmarkAcciones": 13.319186581292456
