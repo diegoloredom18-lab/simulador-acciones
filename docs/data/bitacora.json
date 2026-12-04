@@ -5,22 +5,11 @@
    "Valor del portafolio: $9,678 (-0.8% hoy).",
    "Desde el 2026-05-28: -3.2% vs -1.5% del SPY. El mercado nos va ganando.",
    "Vigía: 5 de 12 activos en tendencia alcista. Mejor puntaje: TSLA (66).",
-   "Bastión: 12 activos aprobados. Caída actual del portafolio: 3.7%.",
+   "Bastión: 12 activos aprobados. Caída actual del portafolio: 4.5%.",
    "Oráculo: Señal de compra en SPY, AAPL, TSLA, WMT.",
-   "Martillo: 1 órdenes ejecutadas (0 compras, 1 ventas)."
+   "Martillo: Sin cambios: el portafolio ya está en su objetivo."
   ],
-  "ordenes": [
-   {
-    "fecha": "2026-12-03",
-    "ticker": "XOM",
-    "lado": "VENTA",
-    "acciones": 9.8822,
-    "precio": 161.29,
-    "monto": 1592.31,
-    "ganancia": -2.88,
-    "motivo": "Salida por señal/riesgo"
-   }
-  ]
+  "ordenes": []
  },
  {
   "fecha": "2026-12-02",
