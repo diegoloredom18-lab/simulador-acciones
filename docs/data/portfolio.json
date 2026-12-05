@@ -1,7 +1,7 @@
 {
  "capitalInicial": 10000,
  "inicio": "2026-05-28",
- "efectivo": 3605.006821167592,
+ "efectivo": 2013.6177960859784,
  "posiciones": {
   "TSLA": {
    "acciones": 2.4180032419378015,
@@ -15,9 +15,13 @@
    "acciones": 4.966100348052959,
    "costoPromedio": 349.25453999999996
   },
-  "SPY": {
-   "acciones": 2.3693376434680293,
-   "costoPromedio": 740.7902099999999
+  "XOM": {
+   "acciones": 9.73304095361939,
+   "costoPromedio": 162.38115
+  },
+  "KO": {
+   "acciones": 18.06552528081478,
+   "costoPromedio": 95.76786
   }
  },
  "operaciones": [
@@ -2257,6 +2261,34 @@
    "monto": 1592.31,
    "ganancia": -2.88,
    "motivo": "Salida por señal/riesgo"
+  },
+  {
+   "fecha": "2026-12-04",
+   "ticker": "SPY",
+   "lado": "VENTA",
+   "acciones": 2.3693,
+   "precio": 727.72,
+   "monto": 1722.48,
+   "ganancia": -30.98,
+   "motivo": "Salida por señal/riesgo"
+  },
+  {
+   "fecha": "2026-12-04",
+   "ticker": "XOM",
+   "lado": "COMPRA",
+   "acciones": 9.733,
+   "precio": 162.38,
+   "monto": 1582.04,
+   "motivo": "Entrada/aumento por señal"
+  },
+  {
+   "fecha": "2026-12-04",
+   "ticker": "KO",
+   "lado": "COMPRA",
+   "acciones": 18.0655,
+   "precio": 95.77,
+   "monto": 1731.83,
+   "motivo": "Entrada/aumento por señal"
   }
  ],
  "historial": [
@@ -2919,6 +2951,11 @@
    "fecha": "2026-12-03",
    "valor": 9677.57,
    "benchmark": 9845.28
+  },
+  {
+   "fecha": "2026-12-04",
+   "valor": 9613.71,
+   "benchmark": 9697.43
   }
  ],
  "benchmarkAcciones": 13.319186581292456
