@@ -1,5 +1,28 @@
 [
  {
+  "fecha": "2026-12-09",
+  "lineas": [
+   "Valor del portafolio: $9,504 (-0.7% hoy).",
+   "Desde el 2026-05-28: -5.0% vs -3.5% del SPY. El mercado nos va ganando.",
+   "Vigía: 5 de 12 activos en tendencia alcista. Mejor puntaje: WMT (61).",
+   "Bastión: 12 activos aprobados. Caída actual del portafolio: 5.6%.",
+   "Oráculo: Señal de compra en AAPL, TSLA, KO, WMT.",
+   "Martillo: 1 órdenes ejecutadas (0 compras, 1 ventas)."
+  ],
+  "ordenes": [
+   {
+    "fecha": "2026-12-09",
+    "ticker": "XOM",
+    "lado": "VENTA",
+    "acciones": 9.733,
+    "precio": 163.23,
+    "monto": 1587.12,
+    "ganancia": 8.25,
+    "motivo": "Salida por señal/riesgo"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-08",
   "lineas": [
    "Valor del portafolio: $9,566 (+0.4% hoy).",
@@ -1697,18 +1720,6 @@
    "Desde el 2026-05-28: -2.3% vs +0.2% del SPY. El mercado nos va ganando.",
    "Vigía: 9 de 12 activos en tendencia alcista. Mejor puntaje: MSFT (71).",
    "Bastión: 12 activos aprobados. Caída actual del portafolio: 1.4%.",
-   "Oráculo: Señal de compra en AAPL, NVDA, TSLA, JPM, KO, XOM.",
-   "Martillo: Sin cambios: el portafolio ya está en su objetivo."
-  ],
-  "ordenes": []
- },
- {
-  "fecha": "2026-09-15",
-  "lineas": [
-   "Valor del portafolio: $9,843 (+0.4% hoy).",
-   "Desde el 2026-05-28: -1.6% vs +0.6% del SPY. El mercado nos va ganando.",
-   "Vigía: 9 de 12 activos en tendencia alcista. Mejor puntaje: XOM (79).",
-   "Bastión: 12 activos aprobados. Caída actual del portafolio: 1.9%.",
    "Oráculo: Señal de compra en AAPL, NVDA, TSLA, JPM, KO, XOM.",
    "Martillo: Sin cambios: el portafolio ya está en su objetivo."
   ],
