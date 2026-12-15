@@ -1,7 +1,7 @@
 {
  "capitalInicial": 10000,
  "inicio": "2026-05-28",
- "efectivo": 3514.801714667009,
+ "efectivo": 6849.728112462966,
  "posiciones": {
   "TSLA": {
    "acciones": 2.4180032419378015,
@@ -10,14 +10,6 @@
   "WMT": {
    "acciones": 12.469293370685474,
    "costoPromedio": 122.08764427070516
-  },
-  "AAPL": {
-   "acciones": 4.966100348052959,
-   "costoPromedio": 349.25453999999996
-  },
-  "KO": {
-   "acciones": 18.06552528081478,
-   "costoPromedio": 95.76786
   }
  },
  "operaciones": [
@@ -2314,6 +2306,26 @@
    "monto": 1464.03,
    "ganancia": -82.92,
    "motivo": "Salida por señal/riesgo"
+  },
+  {
+   "fecha": "2026-12-14",
+   "ticker": "KO",
+   "lado": "VENTA",
+   "acciones": 18.0655,
+   "precio": 93.38,
+   "monto": 1685.33,
+   "ganancia": -43.08,
+   "motivo": "Salida por señal/riesgo"
+  },
+  {
+   "fecha": "2026-12-14",
+   "ticker": "AAPL",
+   "lado": "VENTA",
+   "acciones": 4.9661,
+   "precio": 332.5,
+   "monto": 1649.6,
+   "ganancia": -83.19,
+   "motivo": "Salida por señal/riesgo"
   }
  ],
  "historial": [
@@ -3006,6 +3018,16 @@
    "fecha": "2026-12-11",
    "valor": 9290.59,
    "benchmark": 9393.89
+  },
+  {
+   "fecha": "2026-12-14",
+   "valor": 9255.16,
+   "benchmark": 9289.2
+  },
+  {
+   "fecha": "2026-12-15",
+   "valor": 9259.05,
+   "benchmark": 9262.7
   }
  ],
  "benchmarkAcciones": 13.319186581292456
