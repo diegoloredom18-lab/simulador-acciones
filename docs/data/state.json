@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-15T16:09:01.540Z",
- "fechaMercado": "2026-12-15",
+ "generado": "2026-12-16T09:55:37.262Z",
+ "fechaMercado": "2026-12-14",
  "fuentes": {
   "yahoo": 12
  },
@@ -38,145 +38,143 @@
  },
  "agentes": {
   "vigia": {
-   "estado": "alerta",
-   "resumen": "4 de 12 activos en tendencia alcista. Mejor puntaje: WMT (48).",
-   "alertas": [
-    "JPM: RSI extremo (24)"
-   ],
+   "estado": "ok",
+   "resumen": "4 de 12 activos en tendencia alcista. Mejor puntaje: WMT (52).",
+   "alertas": [],
    "datos": {
     "ranking": [
      {
       "ticker": "WMT",
-      "precio": 121.645,
-      "cambio1d": -0.007789559543230018,
-      "cambio20d": -0.05079415861323644,
-      "cambio60d": 0.13447086626216342,
-      "rsi": 38.844842016020785,
+      "precio": 122.6,
+      "cambio1d": -0.012643955866956658,
+      "cambio20d": -0.04095197641336379,
+      "cambio60d": 0.15098349944046796,
+      "rsi": 41.22942027138968,
       "tendencia": "alcista",
-      "puntaje": 48
+      "puntaje": 52
      },
      {
       "ticker": "KO",
-      "precio": 93.2604,
-      "cambio1d": -0.001815262763566361,
-      "cambio20d": -0.05731397294059959,
-      "cambio60d": 0.07642889378534079,
-      "rsi": 41.68130672881454,
+      "precio": 93.43,
+      "cambio1d": -0.007963474198343645,
+      "cambio20d": -0.05341042758128778,
+      "cambio60d": 0.06457769548497372,
+      "rsi": 42.32230348131469,
       "tendencia": "alcista",
-      "puntaje": 41
+      "puntaje": 40
      },
      {
       "ticker": "TSLA",
-      "precio": 369.1051,
-      "cambio1d": 0.01802438149874508,
-      "cambio20d": -0.02800574077000062,
-      "cambio60d": -0.016506528110844743,
-      "rsi": 46.431187611062896,
+      "precio": 362.57,
+      "cambio1d": 0.03837672194060193,
+      "cambio20d": -0.07085746501973256,
+      "cambio60d": -0.004666867982540346,
+      "rsi": 43.97271179012635,
       "tendencia": "alcista",
-      "puntaje": 30
+      "puntaje": 31
      },
      {
       "ticker": "AAPL",
-      "precio": 329.74,
-      "cambio1d": -0.008807526978687585,
-      "cambio20d": -0.06530982482000103,
-      "cambio60d": -0.02651933277574836,
-      "rsi": 34.35996281535712,
+      "precio": 332.67,
+      "cambio1d": -0.017658349328214862,
+      "cambio20d": -0.06624189519184875,
+      "cambio60d": -0.009541650638868915,
+      "rsi": 36.299918338092084,
       "tendencia": "alcista",
-      "puntaje": 22
-     },
-     {
-      "ticker": "AMZN",
-      "precio": 254.975,
-      "cambio1d": 0.006692198357548973,
-      "cambio20d": -0.010766246362754583,
-      "cambio60d": -0.013445540723544203,
-      "rsi": 48.978454961745186,
-      "tendencia": "bajista",
-      "puntaje": -38
+      "puntaje": 25
      },
      {
       "ticker": "META",
-      "precio": 670.17,
-      "cambio1d": 0.016733926024820267,
-      "cambio20d": 0.07067626409599126,
-      "cambio60d": -0.09520094809688029,
-      "rsi": 56.942189345500466,
+      "precio": 659.14,
+      "cambio1d": -0.04029469362200888,
+      "cambio20d": 0.027979110411450625,
+      "cambio60d": -0.008389887484431369,
+      "rsi": 54.598232991832504,
       "tendencia": "bajista",
-      "puntaje": -45
+      "puntaje": -33
      },
      {
-      "ticker": "XOM",
-      "precio": 148.62,
-      "cambio1d": -0.017258480460226044,
-      "cambio20d": -0.10936657278120687,
-      "cambio60d": -0.05522382651514135,
-      "rsi": 26.79421500982157,
+      "ticker": "AMZN",
+      "precio": 253.28,
+      "cambio1d": 0.0035262886802172044,
+      "cambio20d": -0.0501762544063602,
+      "cambio60d": -0.0016948484490165727,
+      "rsi": 47.45753071108423,
+      "tendencia": "bajista",
+      "puntaje": -37
+     },
+     {
+      "ticker": "SPY",
+      "precio": 697.43,
+      "cambio1d": -0.011144351968693789,
+      "cambio20d": -0.07548020202288008,
+      "cambio60d": -0.08436503039294219,
+      "rsi": 34.10730415002864,
       "tendencia": "bajista",
       "puntaje": -57
      },
      {
-      "ticker": "SPY",
-      "precio": 695.44,
-      "cambio1d": -0.0028533329509770056,
-      "cambio20d": -0.060152713021150106,
-      "cambio60d": -0.10091790562378788,
-      "rsi": 33.4405044063775,
+      "ticker": "XOM",
+      "precio": 151.23,
+      "cambio1d": -0.008587911367510137,
+      "cambio20d": -0.10789287399716863,
+      "cambio60d": -0.06943516320419996,
+      "rsi": 29.4034811737218,
       "tendencia": "bajista",
-      "puntaje": -60
+      "puntaje": -58
      },
      {
       "ticker": "MSFT",
-      "precio": 428.15,
-      "cambio1d": -0.00009341647399518926,
-      "cambio20d": -0.1718429304322917,
-      "cambio60d": -0.14479961665290775,
-      "rsi": 29.115392212892388,
+      "precio": 428.19,
+      "cambio1d": -0.026641813098133738,
+      "cambio20d": -0.18107735786665102,
+      "cambio60d": -0.13115732060678365,
+      "rsi": 29.12463873588152,
       "tendencia": "bajista",
-      "puntaje": -69
+      "puntaje": -67
      },
      {
       "ticker": "JPM",
-      "precio": 290.465,
-      "cambio1d": -0.012326158658913955,
-      "cambio20d": -0.14116968747228054,
-      "cambio60d": -0.17079274343377138,
-      "rsi": 23.758977366900638,
+      "precio": 294.09,
+      "cambio1d": -0.02908550676791022,
+      "cambio20d": -0.15049539270342882,
+      "cambio60d": -0.15475397359615695,
+      "rsi": 25.3980652525006,
       "tendencia": "bajista",
-      "puntaje": -76
+      "puntaje": -73
      },
      {
       "ticker": "GOOGL",
-      "precio": 266.045,
-      "cambio1d": -0.0020443377471021096,
-      "cambio20d": -0.061573968091151565,
-      "cambio60d": -0.24993600160588036,
-      "rsi": 35.83173164596366,
+      "precio": 266.59,
+      "cambio1d": -0.008406174446717651,
+      "cambio20d": -0.09796238774861099,
+      "cambio60d": -0.2367236177336427,
+      "rsi": 36.1024075400425,
       "tendencia": "bajista",
-      "puntaje": -79
+      "puntaje": -78
      },
      {
       "ticker": "NVDA",
-      "precio": 121.97,
-      "cambio1d": -0.013347354796958477,
-      "cambio20d": -0.2175933409797115,
-      "cambio60d": -0.4627279342710596,
-      "rsi": 30.477359580632296,
+      "precio": 123.62,
+      "cambio1d": -0.030659452677801236,
+      "cambio20d": -0.2396831049368935,
+      "cambio60d": -0.44294061743376867,
+      "rsi": 31.122978579702945,
       "tendencia": "bajista",
-      "puntaje": -82
+      "puntaje": -81
      }
     ]
    }
   },
   "bastion": {
    "estado": "ok",
-   "resumen": "12 activos aprobados. Caída actual del portafolio: 8.7%.",
+   "resumen": "12 activos aprobados. Caída actual del portafolio: 8.6%.",
    "alertas": [],
    "datos": {
     "activos": [
      {
       "ticker": "SPY",
-      "volatilidad": 0.1540611297446866,
+      "volatilidad": 0.15404037123116968,
       "maxDrawdown": 0.11459523289992181,
       "var95": 0.015387440313234468,
       "beta": 1,
@@ -185,105 +183,105 @@
      },
      {
       "ticker": "AAPL",
-      "volatilidad": 0.25224471555944034,
+      "volatilidad": 0.25255939255433035,
       "maxDrawdown": 0.1270621530506439,
       "var95": 0.02142382094554862,
-      "beta": 0.5852539215418954,
+      "beta": 0.5853038008454063,
       "aprobado": true,
-      "pesoMax": 0.17839818725318726
+      "pesoMax": 0.17817591159402096
      },
      {
       "ticker": "MSFT",
-      "volatilidad": 0.34859790312396255,
+      "volatilidad": 0.34868121134140384,
       "maxDrawdown": 0.273797727477457,
       "var95": 0.03178694930904835,
-      "beta": 0.9495046074907133,
+      "beta": 0.9503131745672024,
       "aprobado": true,
-      "pesoMax": 0.12908855617527296
+      "pesoMax": 0.12905771385524756
      },
      {
       "ticker": "NVDA",
-      "volatilidad": 0.5351253442361475,
-      "maxDrawdown": 0.4893623078462452,
+      "volatilidad": 0.5350409688727813,
+      "maxDrawdown": 0.4824544436824861,
       "var95": 0.04420145715720214,
-      "beta": 2.452159383583634,
+      "beta": 2.450630375098846,
       "aprobado": true,
-      "pesoMax": 0.08409244765679005
+      "pesoMax": 0.08410570894188818
      },
      {
       "ticker": "AMZN",
-      "volatilidad": 0.34824843646017023,
+      "volatilidad": 0.3486086681747581,
       "maxDrawdown": 0.19641846551863532,
       "var95": 0.03341333533338342,
-      "beta": 1.2352062104406145,
+      "beta": 1.2375165726361717,
       "aprobado": true,
-      "pesoMax": 0.12921809630334613
+      "pesoMax": 0.1290845699150585
      },
      {
       "ticker": "GOOGL",
-      "volatilidad": 0.3461309721783648,
+      "volatilidad": 0.3461408694771107,
       "maxDrawdown": 0.3402734916298997,
       "var95": 0.034406927468506376,
-      "beta": 1.2586399299644018,
+      "beta": 1.2589832326082429,
       "aprobado": true,
-      "pesoMax": 0.13000859101626724
+      "pesoMax": 0.13000487364574476
      },
      {
       "ticker": "META",
-      "volatilidad": 0.4341203837954929,
+      "volatilidad": 0.43384829255084023,
       "maxDrawdown": 0.2873316729444263,
       "var95": 0.03985084882551504,
-      "beta": 1.3388288099893817,
+      "beta": 1.3408918421090934,
       "aprobado": true,
-      "pesoMax": 0.10365788311197746
+      "pesoMax": 0.10372289293895678
      },
      {
       "ticker": "TSLA",
-      "volatilidad": 0.48539627830615234,
+      "volatilidad": 0.4863939520461701,
       "maxDrawdown": 0.39103453907079283,
       "var95": 0.04299424184261036,
-      "beta": 2.0623084569466354,
+      "beta": 2.0626581573634346,
       "aprobado": true,
-      "pesoMax": 0.09270775655106547
+      "pesoMax": 0.09251759774292681
      },
      {
       "ticker": "JPM",
-      "volatilidad": 0.22654289957705104,
-      "maxDrawdown": 0.20062955599734936,
+      "volatilidad": 0.22626724279805832,
+      "maxDrawdown": 0.19065342166271487,
       "var95": 0.025352258722032617,
-      "beta": 0.7724584721034103,
+      "beta": 0.770750966947347,
       "aprobado": true,
       "pesoMax": 0.18
      },
      {
       "ticker": "KO",
-      "volatilidad": 0.18988316296986618,
+      "volatilidad": 0.18992681165085806,
       "maxDrawdown": 0.0786762857573777,
       "var95": 0.015628250232886387,
-      "beta": -0.2032698491995731,
+      "beta": -0.2040879643343195,
       "aprobado": true,
       "pesoMax": 0.18
      },
      {
       "ticker": "XOM",
-      "volatilidad": 0.2790459802669066,
-      "maxDrawdown": 0.20129194869824346,
+      "volatilidad": 0.2786151962711597,
+      "maxDrawdown": 0.20112287988182465,
       "var95": 0.03298489322879039,
-      "beta": -0.46616565447769953,
+      "beta": -0.4679417605920784,
       "aprobado": true,
-      "pesoMax": 0.16126374569867533
+      "pesoMax": 0.16151308543918816
      },
      {
       "ticker": "WMT",
-      "volatilidad": 0.2594376755107925,
+      "volatilidad": 0.2593094401819188,
       "maxDrawdown": 0.23341498700351992,
       "var95": 0.024784507083130514,
-      "beta": 0.01621567875683005,
+      "beta": 0.015141965469456772,
       "aprobado": true,
-      "pesoMax": 0.1734520628563372
+      "pesoMax": 0.17353783945709883
      }
     ],
-    "drawdownPortafolio": 0.08684267128680442,
+    "drawdownPortafolio": 0.08645886571146118,
     "defensivo": false,
     "multiplicador": 1
    }
@@ -298,28 +296,28 @@
       "ticker": "SPY",
       "estrategia": "rsiReversion",
       "nombre": "Reversión RSI",
-      "sharpe": 1.242556563788931,
-      "rendimiento": 0.07706402991898043,
+      "sharpe": 1.2908373771910486,
+      "rendimiento": 0.08014604622454069,
       "posicion": 1,
       "senal": "FUERA",
-      "motivo": "Reversión RSI (Sharpe 1.24) · descartada por Vigía (puntaje muy negativo)"
+      "motivo": "Reversión RSI (Sharpe 1.29) · descartada por Vigía (puntaje muy negativo)"
      },
      {
       "ticker": "AAPL",
       "estrategia": "momentum",
       "nombre": "Momentum",
-      "sharpe": 1.0160385811384762,
-      "rendimiento": 0.21433152285256707,
+      "sharpe": 1.0656435860720122,
+      "rendimiento": 0.22696210698073105,
       "posicion": 0,
       "senal": "FUERA",
-      "motivo": "Momentum (Sharpe 1.02)"
+      "motivo": "Momentum (Sharpe 1.07)"
      },
      {
       "ticker": "MSFT",
       "estrategia": "rsiReversion",
       "nombre": "Reversión RSI",
-      "sharpe": 0.4436441666203664,
-      "rendimiento": 0.08456173889745244,
+      "sharpe": 0.44401229923843594,
+      "rendimiento": 0.08466306429639192,
       "posicion": 1,
       "senal": "FUERA",
       "motivo": "Reversión RSI (Sharpe 0.44) · descartada por Vigía (puntaje muy negativo)"
@@ -328,11 +326,11 @@
       "ticker": "NVDA",
       "estrategia": "momentum",
       "nombre": "Momentum",
-      "sharpe": 0.21367984655974534,
-      "rendimiento": 0.021740290568071474,
+      "sharpe": 0.2744428707448854,
+      "rendimiento": 0.03857562879680598,
       "posicion": 0,
       "senal": "FUERA",
-      "motivo": "Momentum (Sharpe 0.21)"
+      "motivo": "Momentum (Sharpe 0.27)"
      },
      {
       "ticker": "AMZN",
@@ -348,8 +346,8 @@
       "ticker": "GOOGL",
       "estrategia": "breakout",
       "nombre": "Ruptura de máximos",
-      "sharpe": 0.36892593048764105,
-      "rendimiento": 0.04617054782617358,
+      "sharpe": 0.3689279747950883,
+      "rendimiento": 0.04617082634902592,
       "posicion": 0,
       "senal": "FUERA",
       "motivo": "Ruptura de máximos (Sharpe 0.37)"
@@ -368,11 +366,11 @@
       "ticker": "TSLA",
       "estrategia": "rsiReversion",
       "nombre": "Reversión RSI",
-      "sharpe": 0.6699086311341477,
-      "rendimiento": 0.17736986101193963,
+      "sharpe": 0.614668005783086,
+      "rendimiento": 0.1565242271296141,
       "posicion": 1,
       "senal": "COMPRAR",
-      "motivo": "Reversión RSI (Sharpe 0.67)"
+      "motivo": "Reversión RSI (Sharpe 0.61)"
      },
      {
       "ticker": "JPM",
@@ -388,31 +386,31 @@
       "ticker": "KO",
       "estrategia": "rsiReversion",
       "nombre": "Reversión RSI",
-      "sharpe": 2.401522566787736,
-      "rendimiento": 0.13502661741035693,
+      "sharpe": 2.059205300637671,
+      "rendimiento": 0.10708057147133765,
       "posicion": 0,
       "senal": "FUERA",
-      "motivo": "Reversión RSI (Sharpe 2.40)"
+      "motivo": "Reversión RSI (Sharpe 2.06)"
      },
      {
       "ticker": "XOM",
       "estrategia": "buyhold",
       "nombre": "Comprar y mantener",
-      "sharpe": 1.1658110751311492,
-      "rendimiento": 0.32830284602621007,
+      "sharpe": 1.1306306524430967,
+      "rendimiento": 0.31627806284201965,
       "posicion": 1,
       "senal": "FUERA",
-      "motivo": "Comprar y mantener (Sharpe 1.17) · descartada por Vigía (puntaje muy negativo)"
+      "motivo": "Comprar y mantener (Sharpe 1.13) · descartada por Vigía (puntaje muy negativo)"
      },
      {
       "ticker": "WMT",
       "estrategia": "buyhold",
       "nombre": "Comprar y mantener",
-      "sharpe": 0.3603830934560692,
-      "rendimiento": 0.061167739962127765,
+      "sharpe": 0.3449104032959386,
+      "rendimiento": 0.05695315420792868,
       "posicion": 1,
       "senal": "COMPRAR",
-      "motivo": "Comprar y mantener (Sharpe 0.36)"
+      "motivo": "Comprar y mantener (Sharpe 0.34)"
      }
     ]
    }
@@ -428,43 +426,43 @@
       "ticker": "WMT",
       "acciones": 12.469293370685474,
       "costoPromedio": 122.08764427070516,
-      "precio": 121.645,
-      "valor": 1516.8271920770344,
-      "peso": 0.16382099251474028,
-      "ganancia": -5.519461270275748
+      "precio": 122.6,
+      "valor": 1528.735367246039,
+      "peso": 0.16517656598478617,
+      "ganancia": 6.3887138987288585
      },
      {
       "ticker": "TSLA",
       "acciones": 2.4180032419378015,
       "costoPromedio": 372.9009106467591,
-      "precio": 369.1051,
-      "valor": 892.4973284157763,
-      "peso": 0.09639186251508147,
-      "ganancia": -9.178282449645511
+      "precio": 362.57,
+      "valor": 876.6954354293887,
+      "peso": 0.09472505480110163,
+      "ganancia": -24.98017543603324
      }
     ],
     "efectivo": 6849.728112462966,
-    "valor": 9259.052632955776
+    "valor": 9255.158915138394
    }
   },
   "eco": {
-   "estado": "alerta",
-   "resumen": "Desde el 2026-05-28: -7.4% vs -7.4% del SPY. El mercado nos va ganando.",
+   "estado": "ok",
+   "resumen": "Desde el 2026-05-28: -7.4% vs -7.1% del SPY. El mercado nos va ganando.",
    "alertas": [],
    "datos": {
     "lineas": [
-     "Valor del portafolio: $9,259 (+0.0% hoy).",
-     "Desde el 2026-05-28: -7.4% vs -7.4% del SPY. El mercado nos va ganando.",
-     "Vigía: 4 de 12 activos en tendencia alcista. Mejor puntaje: WMT (48).",
-     "Bastión: 12 activos aprobados. Caída actual del portafolio: 8.7%.",
+     "Valor del portafolio: $9,255 (-0.0% hoy).",
+     "Desde el 2026-05-28: -7.4% vs -7.1% del SPY. El mercado nos va ganando.",
+     "Vigía: 4 de 12 activos en tendencia alcista. Mejor puntaje: WMT (52).",
+     "Bastión: 12 activos aprobados. Caída actual del portafolio: 8.6%.",
      "Oráculo: Señal de compra en TSLA, WMT.",
      "Martillo: Sin cambios: el portafolio ya está en su objetivo."
     ],
-    "rendimiento": -0.07409500000000002,
-    "rendimientoBenchmark": -0.07372999999999996,
-    "sharpe": -1.1267641111089428,
+    "rendimiento": -0.074484,
+    "rendimientoBenchmark": -0.07107999999999992,
+    "sharpe": -1.1293185679437732,
     "maxDrawdown": 0.08684267128680442,
-    "totalAlertas": 1
+    "totalAlertas": 0
    }
   }
  }
