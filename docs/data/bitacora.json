@@ -1,5 +1,50 @@
 [
  {
+  "fecha": "2026-12-16",
+  "lineas": [
+   "Valor del portafolio: $9,214 (-0.2% hoy).",
+   "Desde el 2026-05-28: -7.9% vs -7.3% del SPY. El mercado nos va ganando.",
+   "Vigía: 3 de 12 activos en tendencia alcista. Mejor puntaje: KO (38).",
+   "Bastión: 12 activos aprobados. Caída actual del portafolio: 8.9%.",
+   "Oráculo: Sin señales de compra: recomienda efectivo.",
+   "Martillo: 2 órdenes ejecutadas (0 compras, 2 ventas)."
+  ],
+  "ordenes": [
+   {
+    "fecha": "2026-12-16",
+    "ticker": "WMT",
+    "lado": "VENTA",
+    "acciones": 12.4693,
+    "precio": 119.37,
+    "monto": 1486.97,
+    "ganancia": -33.88,
+    "motivo": "Salida por señal/riesgo"
+   },
+   {
+    "fecha": "2026-12-16",
+    "ticker": "TSLA",
+    "lado": "VENTA",
+    "acciones": 2.418,
+    "precio": 363.38,
+    "monto": 877.77,
+    "ganancia": -23.03,
+    "motivo": "Salida por señal/riesgo"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-15",
+  "lineas": [
+   "Valor del portafolio: $9,236 (-0.2% hoy).",
+   "Desde el 2026-05-28: -7.6% vs -8.3% del SPY. Le vamos ganando al mercado.",
+   "Vigía: 4 de 12 activos en tendencia alcista. Mejor puntaje: WMT (45).",
+   "Bastión: 12 activos aprobados. Caída actual del portafolio: 8.7%.",
+   "Oráculo: Señal de compra en TSLA, WMT.",
+   "Martillo: Sin cambios: el portafolio ya está en su objetivo."
+  ],
+  "ordenes": []
+ },
+ {
   "fecha": "2026-12-14",
   "lineas": [
    "Valor del portafolio: $9,255 (-0.0% hoy).",
@@ -1651,88 +1696,6 @@
     "acciones": 11.3438,
     "precio": 108.03,
     "monto": 1226.74,
-    "motivo": "Entrada/aumento por señal"
-   }
-  ]
- },
- {
-  "fecha": "2026-09-24",
-  "lineas": [
-   "Valor del portafolio: $9,790 (-0.6% hoy).",
-   "Desde el 2026-05-28: -2.1% vs +2.2% del SPY. El mercado nos va ganando.",
-   "Vigía: 8 de 12 activos en tendencia alcista. Mejor puntaje: META (88).",
-   "Bastión: 12 activos aprobados. Caída actual del portafolio: 1.4%.",
-   "Oráculo: Señal de compra en AAPL, NVDA, TSLA, JPM, KO, XOM.",
-   "Martillo: 2 órdenes ejecutadas (1 compras, 1 ventas)."
-  ],
-  "ordenes": [
-   {
-    "fecha": "2026-09-24",
-    "ticker": "WMT",
-    "lado": "VENTA",
-    "acciones": 15.0624,
-    "precio": 107.54,
-    "monto": 1618.14,
-    "ganancia": -40.73,
-    "motivo": "Salida por señal/riesgo"
-   },
-   {
-    "fecha": "2026-09-24",
-    "ticker": "JPM",
-    "lado": "COMPRA",
-    "acciones": 5.0644,
-    "precio": 337.05,
-    "monto": 1708.67,
-    "motivo": "Entrada/aumento por señal"
-   }
-  ]
- },
- {
-  "fecha": "2026-09-23",
-  "lineas": [
-   "Valor del portafolio: $9,846 (-0.2% hoy).",
-   "Desde el 2026-05-28: -1.5% vs +2.3% del SPY. El mercado nos va ganando.",
-   "Vigía: 8 de 12 activos en tendencia alcista. Mejor puntaje: META (86).",
-   "Bastión: 12 activos aprobados. Caída actual del portafolio: 1.2%.",
-   "Oráculo: Señal de compra en AAPL, NVDA, TSLA, KO, XOM, WMT.",
-   "Martillo: 4 órdenes ejecutadas (3 compras, 1 ventas)."
-  ],
-  "ordenes": [
-   {
-    "fecha": "2026-09-23",
-    "ticker": "JPM",
-    "lado": "VENTA",
-    "acciones": 4.6675,
-    "precio": 335.69,
-    "monto": 1565.23,
-    "ganancia": 78.71,
-    "motivo": "Salida por señal/riesgo"
-   },
-   {
-    "fecha": "2026-09-23",
-    "ticker": "NVDA",
-    "lado": "COMPRA",
-    "acciones": 0.8917,
-    "precio": 225.62,
-    "monto": 201.39,
-    "motivo": "Entrada/aumento por señal"
-   },
-   {
-    "fecha": "2026-09-23",
-    "ticker": "WMT",
-    "lado": "COMPRA",
-    "acciones": 2.4049,
-    "precio": 110.59,
-    "monto": 266.21,
-    "motivo": "Entrada/aumento por señal"
-   },
-   {
-    "fecha": "2026-09-23",
-    "ticker": "AAPL",
-    "lado": "COMPRA",
-    "acciones": 0.865,
-    "precio": 336.93,
-    "monto": 291.73,
     "motivo": "Entrada/aumento por señal"
    }
   ]

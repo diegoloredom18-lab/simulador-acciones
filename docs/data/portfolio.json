@@ -1,17 +1,8 @@
 {
  "capitalInicial": 10000,
  "inicio": "2026-05-28",
- "efectivo": 6849.728112462966,
- "posiciones": {
-  "TSLA": {
-   "acciones": 2.4180032419378015,
-   "costoPromedio": 372.9009106467591
-  },
-  "WMT": {
-   "acciones": 12.469293370685474,
-   "costoPromedio": 122.08764427070516
-  }
- },
+ "efectivo": 9214.473817062473,
+ "posiciones": {},
  "operaciones": [
   {
    "fecha": "2026-05-28",
@@ -2326,6 +2317,26 @@
    "monto": 1649.6,
    "ganancia": -83.19,
    "motivo": "Salida por señal/riesgo"
+  },
+  {
+   "fecha": "2026-12-16",
+   "ticker": "WMT",
+   "lado": "VENTA",
+   "acciones": 12.4693,
+   "precio": 119.37,
+   "monto": 1486.97,
+   "ganancia": -33.88,
+   "motivo": "Salida por señal/riesgo"
+  },
+  {
+   "fecha": "2026-12-16",
+   "ticker": "TSLA",
+   "lado": "VENTA",
+   "acciones": 2.418,
+   "precio": 363.38,
+   "monto": 877.77,
+   "ganancia": -23.03,
+   "motivo": "Salida por señal/riesgo"
   }
  ],
  "historial": [
@@ -3033,6 +3044,16 @@
    "fecha": "2026-12-14",
    "valor": 9255.16,
    "benchmark": 9289.2
+  },
+  {
+   "fecha": "2026-12-15",
+   "valor": 9235.96,
+   "benchmark": 9171.19
+  },
+  {
+   "fecha": "2026-12-16",
+   "valor": 9214.47,
+   "benchmark": 9272.15
   }
  ],
  "benchmarkAcciones": 13.319186581292456
