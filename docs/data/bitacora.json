@@ -5,32 +5,11 @@
    "Valor del portafolio: $9,214 (-0.2% hoy).",
    "Desde el 2026-05-28: -7.9% vs -7.3% del SPY. El mercado nos va ganando.",
    "Vigía: 3 de 12 activos en tendencia alcista. Mejor puntaje: KO (38).",
-   "Bastión: 12 activos aprobados. Caída actual del portafolio: 8.9%.",
+   "Bastión: 12 activos aprobados. Caída actual del portafolio: 9.1%.",
    "Oráculo: Sin señales de compra: recomienda efectivo.",
-   "Martillo: 2 órdenes ejecutadas (0 compras, 2 ventas)."
+   "Martillo: Sin cambios: el portafolio ya está en su objetivo."
   ],
-  "ordenes": [
-   {
-    "fecha": "2026-12-16",
-    "ticker": "WMT",
-    "lado": "VENTA",
-    "acciones": 12.4693,
-    "precio": 119.37,
-    "monto": 1486.97,
-    "ganancia": -33.88,
-    "motivo": "Salida por señal/riesgo"
-   },
-   {
-    "fecha": "2026-12-16",
-    "ticker": "TSLA",
-    "lado": "VENTA",
-    "acciones": 2.418,
-    "precio": 363.38,
-    "monto": 877.77,
-    "ganancia": -23.03,
-    "motivo": "Salida por señal/riesgo"
-   }
-  ]
+  "ordenes": []
  },
  {
   "fecha": "2026-12-15",
