@@ -1,8 +1,21 @@
 {
  "capitalInicial": 10000,
  "inicio": "2026-05-28",
- "efectivo": 9214.473817062473,
- "posiciones": {},
+ "efectivo": 5102.297126823802,
+ "posiciones": {
+  "TSLA": {
+   "acciones": 2.2783166855507857,
+   "costoPromedio": 376.218015
+  },
+  "WMT": {
+   "acciones": 13.263236030213708,
+   "costoPromedio": 120.18006
+  },
+  "KO": {
+   "acciones": 17.84804697266102,
+   "costoPromedio": 92.836395
+  }
+ },
  "operaciones": [
   {
    "fecha": "2026-05-28",
@@ -2337,6 +2350,33 @@
    "monto": 877.77,
    "ganancia": -23.03,
    "motivo": "Salida por señal/riesgo"
+  },
+  {
+   "fecha": "2026-12-17",
+   "ticker": "TSLA",
+   "lado": "COMPRA",
+   "acciones": 2.2783,
+   "precio": 376.22,
+   "monto": 858,
+   "motivo": "Entrada/aumento por señal"
+  },
+  {
+   "fecha": "2026-12-17",
+   "ticker": "WMT",
+   "lado": "COMPRA",
+   "acciones": 13.2632,
+   "precio": 120.18,
+   "monto": 1595.57,
+   "motivo": "Entrada/aumento por señal"
+  },
+  {
+   "fecha": "2026-12-17",
+   "ticker": "KO",
+   "lado": "COMPRA",
+   "acciones": 17.848,
+   "precio": 92.84,
+   "monto": 1658.61,
+   "motivo": "Entrada/aumento por señal"
   }
  ],
  "historial": [
@@ -3054,6 +3094,11 @@
    "fecha": "2026-12-16",
    "valor": 9214.47,
    "benchmark": 9272.15
+  },
+  {
+   "fecha": "2026-12-17",
+   "valor": 9208.31,
+   "benchmark": 9578.36
   }
  ],
  "benchmarkAcciones": 13.319186581292456

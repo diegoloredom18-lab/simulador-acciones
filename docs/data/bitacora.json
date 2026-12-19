@@ -1,5 +1,45 @@
 [
  {
+  "fecha": "2026-12-17",
+  "lineas": [
+   "Valor del portafolio: $9,208 (-0.1% hoy).",
+   "Desde el 2026-05-28: -7.9% vs -4.2% del SPY. El mercado nos va ganando.",
+   "Vigía: 3 de 12 activos en tendencia alcista. Mejor puntaje: WMT (40).",
+   "Bastión: 12 activos aprobados. Caída actual del portafolio: 9.1%.",
+   "Oráculo: Señal de compra en TSLA, KO, WMT.",
+   "Martillo: 3 órdenes ejecutadas (3 compras, 0 ventas)."
+  ],
+  "ordenes": [
+   {
+    "fecha": "2026-12-17",
+    "ticker": "TSLA",
+    "lado": "COMPRA",
+    "acciones": 2.2783,
+    "precio": 376.22,
+    "monto": 858,
+    "motivo": "Entrada/aumento por señal"
+   },
+   {
+    "fecha": "2026-12-17",
+    "ticker": "WMT",
+    "lado": "COMPRA",
+    "acciones": 13.2632,
+    "precio": 120.18,
+    "monto": 1595.57,
+    "motivo": "Entrada/aumento por señal"
+   },
+   {
+    "fecha": "2026-12-17",
+    "ticker": "KO",
+    "lado": "COMPRA",
+    "acciones": 17.848,
+    "precio": 92.84,
+    "monto": 1658.61,
+    "motivo": "Entrada/aumento por señal"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-16",
   "lineas": [
    "Valor del portafolio: $9,214 (-0.2% hoy).",
@@ -1584,97 +1624,6 @@
     "acciones": 1.3078,
     "precio": 338.31,
     "monto": 442.9,
-    "motivo": "Entrada/aumento por señal"
-   }
-  ]
- },
- {
-  "fecha": "2026-09-25",
-  "lineas": [
-   "Valor del portafolio: $9,800 (+0.1% hoy).",
-   "Desde el 2026-05-28: -2.0% vs +2.7% del SPY. El mercado nos va ganando.",
-   "Vigía: 8 de 12 activos en tendencia alcista. Mejor puntaje: META (82).",
-   "Bastión: 12 activos aprobados. Caída actual del portafolio: 2.0%.",
-   "Oráculo: Señal de compra en AAPL, MSFT, NVDA, TSLA, JPM, KO, XOM, WMT.",
-   "Martillo: 8 órdenes ejecutadas (2 compras, 6 ventas)."
-  ],
-  "ordenes": [
-   {
-    "fecha": "2026-09-25",
-    "ticker": "AAPL",
-    "lado": "VENTA",
-    "acciones": 1.3775,
-    "precio": 340.64,
-    "monto": 468.77,
-    "ganancia": 39.11,
-    "motivo": "Reducir peso"
-   },
-   {
-    "fecha": "2026-09-25",
-    "ticker": "JPM",
-    "lado": "VENTA",
-    "acciones": 1.3069,
-    "precio": 341.19,
-    "monto": 445.44,
-    "ganancia": 5.41,
-    "motivo": "Reducir peso"
-   },
-   {
-    "fecha": "2026-09-25",
-    "ticker": "XOM",
-    "lado": "VENTA",
-    "acciones": 2.1403,
-    "precio": 159.5,
-    "monto": 341.04,
-    "ganancia": 9.98,
-    "motivo": "Reducir peso"
-   },
-   {
-    "fecha": "2026-09-25",
-    "ticker": "KO",
-    "lado": "VENTA",
-    "acciones": 3.6913,
-    "precio": 87.77,
-    "monto": 323.65,
-    "ganancia": 27.6,
-    "motivo": "Reducir peso"
-   },
-   {
-    "fecha": "2026-09-25",
-    "ticker": "NVDA",
-    "lado": "VENTA",
-    "acciones": 1.3077,
-    "precio": 224.96,
-    "monto": 293.89,
-    "ganancia": 7.77,
-    "motivo": "Reducir peso"
-   },
-   {
-    "fecha": "2026-09-25",
-    "ticker": "TSLA",
-    "lado": "VENTA",
-    "acciones": 0.6222,
-    "precio": 371.92,
-    "monto": 231.19,
-    "ganancia": 3.92,
-    "motivo": "Reducir peso"
-   },
-   {
-    "fecha": "2026-09-25",
-    "ticker": "MSFT",
-    "lado": "COMPRA",
-    "acciones": 1.8944,
-    "precio": 516.43,
-    "monto": 979.3,
-    "motivo": "Entrada/aumento por señal"
-   },
-   {
-    "fecha": "2026-09-25",
-    "ticker": "WMT",
-    "lado": "COMPRA",
-    "acciones": 11.3438,
-    "precio": 108.03,
-    "monto": 1226.74,
     "motivo": "Entrada/aumento por señal"
    }
   ]
