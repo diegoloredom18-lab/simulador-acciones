@@ -1,5 +1,49 @@
 [
  {
+  "fecha": "2026-12-21",
+  "lineas": [
+   "Valor del portafolio: $9,280 (+0.0% hoy).",
+   "Desde el 2026-05-28: -7.2% vs -2.6% del SPY. El mercado nos va ganando.",
+   "Vigía: 4 de 12 activos en tendencia alcista. Mejor puntaje: WMT (50).",
+   "Bastión: 12 activos aprobados. Caída actual del portafolio: 8.5%.",
+   "Oráculo: Señal de compra en SPY, AAPL, TSLA, KO, WMT.",
+   "Martillo: 1 órdenes ejecutadas (1 compras, 0 ventas)."
+  ],
+  "ordenes": [
+   {
+    "fecha": "2026-12-21",
+    "ticker": "SPY",
+    "lado": "COMPRA",
+    "acciones": 2.2807,
+    "precio": 731.85,
+    "monto": 1670.78,
+    "motivo": "Entrada/aumento por señal"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-18",
+  "lineas": [
+   "Valor del portafolio: $9,278 (+0.8% hoy).",
+   "Desde el 2026-05-28: -7.2% vs -3.1% del SPY. El mercado nos va ganando.",
+   "Vigía: 3 de 12 activos en tendencia alcista. Mejor puntaje: WMT (51).",
+   "Bastión: 12 activos aprobados. Caída actual del portafolio: 9.1%.",
+   "Oráculo: Señal de compra en AAPL, TSLA, KO, WMT.",
+   "Martillo: 1 órdenes ejecutadas (1 compras, 0 ventas)."
+  ],
+  "ordenes": [
+   {
+    "fecha": "2026-12-18",
+    "ticker": "AAPL",
+    "lado": "COMPRA",
+    "acciones": 4.8639,
+    "precio": 337.93,
+    "monto": 1645.3,
+    "motivo": "Entrada/aumento por señal"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-17",
   "lineas": [
    "Valor del portafolio: $9,208 (-0.1% hoy).",
@@ -1517,115 +1561,5 @@
    "Martillo: Sin cambios: el portafolio ya está en su objetivo."
   ],
   "ordenes": []
- },
- {
-  "fecha": "2026-09-29",
-  "lineas": [
-   "Valor del portafolio: $9,631 (-1.2% hoy).",
-   "Desde el 2026-05-28: -3.7% vs +1.8% del SPY. El mercado nos va ganando.",
-   "Vigía: 8 de 12 activos en tendencia alcista. Mejor puntaje: META (78).",
-   "Bastión: 12 activos aprobados. Caída actual del portafolio: 2.4%.",
-   "Oráculo: Señal de compra en AAPL, NVDA, TSLA, KO, XOM.",
-   "Martillo: 1 órdenes ejecutadas (0 compras, 1 ventas)."
-  ],
-  "ordenes": [
-   {
-    "fecha": "2026-09-29",
-    "ticker": "WMT",
-    "lado": "VENTA",
-    "acciones": 15.0795,
-    "precio": 106.75,
-    "monto": 1608.08,
-    "ganancia": -22.22,
-    "motivo": "Salida por señal/riesgo"
-   }
-  ]
- },
- {
-  "fecha": "2026-09-28",
-  "lineas": [
-   "Valor del portafolio: $9,747 (-0.5% hoy).",
-   "Desde el 2026-05-28: -2.5% vs +2.0% del SPY. El mercado nos va ganando.",
-   "Vigía: 8 de 12 activos en tendencia alcista. Mejor puntaje: META (76).",
-   "Bastión: 12 activos aprobados. Caída actual del portafolio: 1.9%.",
-   "Oráculo: Señal de compra en AAPL, NVDA, TSLA, KO, XOM, WMT.",
-   "Martillo: 8 órdenes ejecutadas (6 compras, 2 ventas)."
-  ],
-  "ordenes": [
-   {
-    "fecha": "2026-09-28",
-    "ticker": "JPM",
-    "lado": "VENTA",
-    "acciones": 3.7576,
-    "precio": 334.75,
-    "monto": 1256.6,
-    "ganancia": -8.63,
-    "motivo": "Salida por señal/riesgo"
-   },
-   {
-    "fecha": "2026-09-28",
-    "ticker": "MSFT",
-    "lado": "VENTA",
-    "acciones": 1.8944,
-    "precio": 508.97,
-    "monto": 963.22,
-    "ganancia": -14.14,
-    "motivo": "Salida por señal/riesgo"
-   },
-   {
-    "fecha": "2026-09-28",
-    "ticker": "TSLA",
-    "lado": "COMPRA",
-    "acciones": 0.7339,
-    "precio": 357.63,
-    "monto": 262.72,
-    "motivo": "Entrada/aumento por señal"
-   },
-   {
-    "fecha": "2026-09-28",
-    "ticker": "NVDA",
-    "lado": "COMPRA",
-    "acciones": 1.183,
-    "precio": 228.97,
-    "monto": 271.14,
-    "motivo": "Entrada/aumento por señal"
-   },
-   {
-    "fecha": "2026-09-28",
-    "ticker": "XOM",
-    "lado": "COMPRA",
-    "acciones": 2.4711,
-    "precio": 161.58,
-    "monto": 399.68,
-    "motivo": "Entrada/aumento por señal"
-   },
-   {
-    "fecha": "2026-09-28",
-    "ticker": "WMT",
-    "lado": "COMPRA",
-    "acciones": 3.7357,
-    "precio": 108.78,
-    "monto": 406.79,
-    "motivo": "Entrada/aumento por señal"
-   },
-   {
-    "fecha": "2026-09-28",
-    "ticker": "KO",
-    "lado": "COMPRA",
-    "acciones": 5.063,
-    "precio": 87.22,
-    "monto": 442.06,
-    "motivo": "Entrada/aumento por señal"
-   },
-   {
-    "fecha": "2026-09-28",
-    "ticker": "AAPL",
-    "lado": "COMPRA",
-    "acciones": 1.3078,
-    "precio": 338.31,
-    "monto": 442.9,
-    "motivo": "Entrada/aumento por señal"
-   }
-  ]
  }
 ]

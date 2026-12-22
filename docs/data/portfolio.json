@@ -1,7 +1,7 @@
 {
  "capitalInicial": 10000,
  "inicio": "2026-05-28",
- "efectivo": 5102.297126823802,
+ "efectivo": 1786.2156003731377,
  "posiciones": {
   "TSLA": {
    "acciones": 2.2783166855507857,
@@ -14,6 +14,14 @@
   "KO": {
    "acciones": 17.84804697266102,
    "costoPromedio": 92.836395
+  },
+  "AAPL": {
+   "acciones": 4.863920897607967,
+   "costoPromedio": 337.92888
+  },
+  "SPY": {
+   "acciones": 2.2806847469737495,
+   "costoPromedio": 731.84574
   }
  },
  "operaciones": [
@@ -2377,6 +2385,24 @@
    "precio": 92.84,
    "monto": 1658.61,
    "motivo": "Entrada/aumento por señal"
+  },
+  {
+   "fecha": "2026-12-18",
+   "ticker": "AAPL",
+   "lado": "COMPRA",
+   "acciones": 4.8639,
+   "precio": 337.93,
+   "monto": 1645.3,
+   "motivo": "Entrada/aumento por señal"
+  },
+  {
+   "fecha": "2026-12-21",
+   "ticker": "SPY",
+   "lado": "COMPRA",
+   "acciones": 2.2807,
+   "precio": 731.85,
+   "monto": 1670.78,
+   "motivo": "Entrada/aumento por señal"
   }
  ],
  "historial": [
@@ -3099,6 +3125,16 @@
    "fecha": "2026-12-17",
    "valor": 9208.31,
    "benchmark": 9578.36
+  },
+  {
+   "fecha": "2026-12-18",
+   "valor": 9277.81,
+   "benchmark": 9688.24
+  },
+  {
+   "fecha": "2026-12-21",
+   "valor": 9279.6,
+   "benchmark": 9742.72
   }
  ],
  "benchmarkAcciones": 13.319186581292456
