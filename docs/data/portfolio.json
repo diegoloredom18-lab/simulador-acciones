@@ -1,7 +1,7 @@
 {
  "capitalInicial": 10000,
  "inicio": "2026-05-28",
- "efectivo": 1786.2156003731377,
+ "efectivo": 392.495976259954,
  "posiciones": {
   "TSLA": {
    "acciones": 2.2783166855507857,
@@ -22,6 +22,10 @@
   "SPY": {
    "acciones": 2.2806847469737495,
    "costoPromedio": 731.84574
+  },
+  "XOM": {
+   "acciones": 8.77060238908319,
+   "costoPromedio": 158.74933499999997
   }
  },
  "operaciones": [
@@ -2403,6 +2407,15 @@
    "precio": 731.85,
    "monto": 1670.78,
    "motivo": "Entrada/aumento por señal"
+  },
+  {
+   "fecha": "2026-12-22",
+   "ticker": "XOM",
+   "lado": "COMPRA",
+   "acciones": 8.7706,
+   "precio": 158.75,
+   "monto": 1393.72,
+   "motivo": "Entrada/aumento por señal"
   }
  ],
  "historial": [
@@ -3135,6 +3148,16 @@
    "fecha": "2026-12-21",
    "valor": 9279.6,
    "benchmark": 9742.72
+  },
+  {
+   "fecha": "2026-12-22",
+   "valor": 9296.2,
+   "benchmark": 9705.69
+  },
+  {
+   "fecha": "2026-12-23",
+   "valor": 9333.3,
+   "benchmark": 9782.14
   }
  ],
  "benchmarkAcciones": 13.319186581292456
