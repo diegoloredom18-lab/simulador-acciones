@@ -1,5 +1,17 @@
 [
  {
+  "fecha": "2026-12-29",
+  "lineas": [
+   "Valor del portafolio: $9,388 (+0.0% hoy).",
+   "Desde el 2026-05-28: -6.1% vs -1.9% del SPY. El mercado nos va ganando.",
+   "Vigía: 2 de 12 activos en tendencia alcista. Mejor puntaje: AMZN (56).",
+   "Bastión: 12 activos aprobados. Caída actual del portafolio: 7.4%.",
+   "Oráculo: Señal de compra en SPY, TSLA, KO, XOM, WMT.",
+   "Martillo: Sin cambios: el portafolio ya está en su objetivo."
+  ],
+  "ordenes": []
+ },
+ {
   "fecha": "2026-12-28",
   "lineas": [
    "Valor del portafolio: $9,383 (-0.1% hoy).",
@@ -1550,17 +1562,5 @@
     "motivo": "Entrada/aumento por señal"
    }
   ]
- },
- {
-  "fecha": "2026-10-06",
-  "lineas": [
-   "Valor del portafolio: $9,831 (+0.2% hoy).",
-   "Desde el 2026-05-28: -1.7% vs +3.8% del SPY. El mercado nos va ganando.",
-   "Vigía: 7 de 12 activos en tendencia alcista. Mejor puntaje: MSFT (81).",
-   "Bastión: 12 activos aprobados. Caída actual del portafolio: 1.7%.",
-   "Oráculo: Señal de compra en AAPL, MSFT, NVDA, TSLA, KO, XOM.",
-   "Martillo: Sin cambios: el portafolio ya está en su objetivo."
-  ],
-  "ordenes": []
  }
 ]

@@ -3174,6 +3174,11 @@
    "fecha": "2026-12-28",
    "valor": 9383.18,
    "benchmark": 9837.28
+  },
+  {
+   "fecha": "2026-12-29",
+   "valor": 9387.78,
+   "benchmark": 9806.52
   }
  ],
  "benchmarkAcciones": 13.319186581292456
