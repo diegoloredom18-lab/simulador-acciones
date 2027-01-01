@@ -1,5 +1,28 @@
 [
  {
+  "fecha": "2026-12-31",
+  "lineas": [
+   "Valor del portafolio: $9,341 (+0.0% hoy).",
+   "Desde el 2026-05-28: -6.6% vs -3.6% del SPY. El mercado nos va ganando.",
+   "Vigía: 2 de 12 activos en tendencia alcista. Mejor puntaje: AMZN (48).",
+   "Bastión: 12 activos aprobados. Caída actual del portafolio: 7.9%.",
+   "Oráculo: Señal de compra en TSLA, KO, XOM, WMT.",
+   "Martillo: 1 órdenes ejecutadas (0 compras, 1 ventas)."
+  ],
+  "ordenes": [
+   {
+    "fecha": "2026-12-31",
+    "ticker": "META",
+    "lado": "VENTA",
+    "acciones": 1.3632,
+    "precio": 702.78,
+    "monto": 957.07,
+    "ganancia": -3.77,
+    "motivo": "Salida por señal/riesgo"
+   }
+  ]
+ },
+ {
   "fecha": "2026-12-30",
   "lineas": [
    "Valor del portafolio: $9,339 (-0.5% hoy).",
@@ -1519,28 +1542,5 @@
    "Martillo: Sin cambios: el portafolio ya está en su objetivo."
   ],
   "ordenes": []
- },
- {
-  "fecha": "2026-10-08",
-  "lineas": [
-   "Valor del portafolio: $9,885 (+0.7% hoy).",
-   "Desde el 2026-05-28: -1.1% vs +3.1% del SPY. El mercado nos va ganando.",
-   "Vigía: 7 de 12 activos en tendencia alcista. Mejor puntaje: MSFT (77).",
-   "Bastión: 12 activos aprobados. Caída actual del portafolio: 1.7%.",
-   "Oráculo: Señal de compra en AAPL, MSFT, NVDA, TSLA, KO, XOM, WMT.",
-   "Martillo: 1 órdenes ejecutadas (0 compras, 1 ventas)."
-  ],
-  "ordenes": [
-   {
-    "fecha": "2026-10-08",
-    "ticker": "KO",
-    "lado": "VENTA",
-    "acciones": 2.4291,
-    "precio": 87.73,
-    "monto": 212.89,
-    "ganancia": 13.73,
-    "motivo": "Reducir peso"
-   }
-  ]
  }
 ]
